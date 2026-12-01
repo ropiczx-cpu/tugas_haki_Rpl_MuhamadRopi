@@ -30,7 +30,7 @@ undang.
 nama dari sofware “Kasireen”dengan tambahan “Aja!” untuk mengajak.
 <p>
   <picture>
-<img scr="content://ru.zdevs.zarchiver.external/storage/emulated/0/WhatsApp/Media/WhatsApp%20Images/IMG-20261201-WA0003.jpg"></img>
+<img scr="https://photos.app.goo.gl/kuAF9g1JfpRHqSL4A"></img>
   </picture>
 </p>
 Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa dengan
