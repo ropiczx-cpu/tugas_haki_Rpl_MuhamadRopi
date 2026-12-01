@@ -28,8 +28,10 @@ undang.
 ○ Nama Brand: Kasireen
 ○ Logo & Elemen Visual: Logo ikon berbentuk Boba thai tea yang di mana di bawah nya ada
 nama dari sofware “Kasireen”dengan tambahan “Aja!” untuk mengajak.
-
+<p>
+  <picture>
 <img scr="content://ru.zdevs.zarchiver.external/storage/emulated/0/WhatsApp/Media/WhatsApp%20Images/IMG-20261201-WA0003.jpg"></img>
-
+  </picture>
+</p>
 Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa dengan
 nama atau logo yang membingungkan konsumen.
