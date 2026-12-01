@@ -24,7 +24,7 @@ skema warna, dan ikon kustom).
 ○ Pernyataan Hak Cipta: Hak Cipta © 2026 oleh EngiSoft . Seluruh hak dilindungi undang-
 undang.
 
-3. Merek (Trademark):
+2. Merek (Trademark):
 ○ Nama Brand: Kasireen
 ○ Logo & Elemen Visual: Logo ikon berbentuk Boba thai tea yang di mana di bawah nya ada
 nama dari sofware “Kasireen”dengan tambahan “Aja!” untuk mengajak.
